@@ -1,2 +1,2 @@
 # stracesystems
-Website for Strace Systems Ltd
+Strace Systems Ltd
